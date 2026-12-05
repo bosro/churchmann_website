@@ -1,0 +1,33 @@
+/* "Our partners" marquee (partners.js). Black on white, set in Playfair Display Black Italic.
+   Everything is prefixed pt- so it cannot clash with the rest of the site.
+   To change the font: change the family name below AND in the Google Fonts link inside partners.js. */
+.pt-wrap{position:relative;overflow:hidden;padding:84px 0 92px;color:#000;text-align:center;background:#fff;
+  border-top:1px solid #000;border-bottom:1px solid #000;
+  font-family:'Playfair Display',Georgia,'Times New Roman',serif}
+.pt-head{max-width:860px;margin:0 auto 46px;padding:0 20px}
+.pt-eyebrow{display:inline-block;font:600 12px/1 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#000;
+  border:1.5px solid #000;border-radius:999px;padding:9px 18px;margin-bottom:22px}
+.pt-title{margin:0;font-weight:900;font-size:clamp(32px,5vw,62px);line-height:1.06;letter-spacing:-.015em;color:#000}
+.pt-title em{font-style:italic;font-weight:900}
+.pt-sub{margin:18px 0 0;font:400 16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#444}
+
+.pt-row{position:relative;overflow:hidden;padding:8px 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.pt-track{display:flex;width:max-content;animation:pt-scroll 45s linear infinite;will-change:transform}
+.pt-rev .pt-track{animation-direction:reverse}
+.pt-row:hover .pt-track{animation-play-state:paused}
+.pt-half{display:flex;flex:none}
+@keyframes pt-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.pt-item{display:inline-flex;align-items:center;gap:26px;padding:0 26px 0 0;white-space:nowrap;font-style:italic;font-weight:900;color:#000;
+  font-size:clamp(32px,4.4vw,58px);line-height:1.25}
+.pt-item b{font-weight:inherit;color:#000;transition:transform .25s}
+.pt-item:hover b{transform:scale(1.05)}
+.pt-dot{font-style:normal;font-size:.42em;color:#000}
+
+@media (max-width:600px){.pt-wrap{padding:60px 0 66px}.pt-head{margin-bottom:32px}.pt-item{gap:18px;padding-right:18px}}
+@media (prefers-reduced-motion:reduce){
+  .pt-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center}
+  .pt-half{flex-wrap:wrap;justify-content:center}.pt-half+.pt-half{display:none}
+  .pt-row{-webkit-mask-image:none;mask-image:none;padding:10px 20px}
+}
