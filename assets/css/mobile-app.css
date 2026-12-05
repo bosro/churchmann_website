@@ -1,0 +1,378 @@
+/* "Get the Churchmann app" section (mobile-app.js). Everything is prefixed ma- so it cannot clash with the site. */
+.ma-wrap {
+  background: #0b0b0b;
+  color: #fff;
+  padding: 96px 20px;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif
+}
+
+.ma-in {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 56px;
+  align-items: center
+}
+
+.ma-eyebrow {
+  display: inline-block;
+  font: 600 12px/1 system-ui, sans-serif;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: #fff;
+  border: 1.5px solid #fff;
+  border-radius: 999px;
+  padding: 9px 18px;
+  margin-bottom: 22px
+}
+
+.ma-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-weight: 900;
+  font-size: clamp(36px, 5.2vw, 64px);
+  line-height: 1.04;
+  letter-spacing: -.015em
+}
+
+.ma-title em {
+  font-style: italic
+}
+
+.ma-sub {
+  margin: 20px 0 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, .78);
+  max-width: 540px
+}
+
+.ma-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px
+}
+
+.ma-list li {
+  position: relative;
+  padding-left: 30px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #fff
+}
+
+.ma-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .35em;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ff455b
+}
+
+.ma-list li::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: calc(.35em + 3px);
+  width: 4px;
+  height: 7px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg)
+}
+
+.ma-stores {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 30px
+}
+
+.ma-store {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  color: #000;
+  border-radius: 14px;
+  padding: 11px 20px 11px 16px;
+  text-decoration: none;
+  min-width: 176px;
+  transition: transform .15s
+}
+
+a.ma-store:hover {
+  transform: translateY(-2px)
+}
+
+.ma-store.ma-soon {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, .5)
+}
+
+.ma-ic svg {
+  width: 26px;
+  height: 26px;
+  display: block
+}
+
+.ma-tx {
+  display: grid;
+  line-height: 1.15;
+  text-align: left
+}
+
+.ma-tx small {
+  font-size: 11px;
+  opacity: .75
+}
+
+.ma-tx b {
+  font-size: 17px;
+  font-weight: 700
+}
+
+.ma-form {
+  margin-top: 26px;
+  max-width: 480px
+}
+
+.ma-lab {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px
+}
+
+.ma-frow {
+  display: flex;
+  gap: 8px
+}
+
+.ma-frow input {
+  flex: 1;
+  min-width: 0;
+  background: #fff;
+  color: #000;
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 20px;
+  font: inherit;
+  font-size: 15px
+}
+
+.ma-frow input:focus {
+  outline: 3px solid #ff455b;
+  outline-offset: 2px
+}
+
+.ma-btn {
+  background: #ff455b;
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 24px;
+  font: 600 15px system-ui, sans-serif;
+  cursor: pointer;
+  white-space: nowrap
+}
+
+.ma-btn:disabled {
+  opacity: .6;
+  cursor: default
+}
+
+.ma-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0
+}
+
+.ma-msg {
+  min-height: 20px;
+  margin: 10px 4px 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, .8)
+}
+
+.ma-err {
+  color: #ff8a8a
+}
+
+.ma-thanks {
+  margin: 26px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff
+}
+
+.ma-note {
+  margin: 18px 0 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, .65)
+}
+
+.ma-note a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px
+}
+
+/* phone */
+.ma-phone {
+  justify-self: center;
+  width: 270px;
+  border-radius: 44px;
+  padding: 11px;
+  background: #1d1d1d;
+  border: 2px solid #333;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .55);
+  transform: rotate(4deg)
+}
+
+.ma-screen {
+  position: relative;
+  background: #f8f9fb;
+  color: #000;
+  border-radius: 34px;
+  overflow: hidden;
+  padding: 42px 0 0;
+  box-sizing: border-box;
+  min-height: 470px
+}
+
+.ma-shot {
+  display: block;
+  width: 100%;
+  height: auto
+}
+
+.ma-screen.ma-fallback {
+  padding: 44px 16px 20px;
+  height: auto;
+  min-height: 470px
+}
+
+.ma-notch {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: 10px;
+  width: 84px;
+  height: 22px;
+  margin-left: -42px;
+  background: #000;
+  border-radius: 999px
+}
+
+.ma-screen::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 60px;
+  background: linear-gradient(rgba(248, 249, 251, 0), #f8f9fb);
+  pointer-events: none
+}
+
+.ma-hi {
+  font-size: 12px;
+  color: #777
+}
+
+.ma-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 26px;
+  line-height: 1.1;
+  margin: 2px 0 14px
+}
+
+.ma-give {
+  background: #ff455b;
+  color: #fff;
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 12px
+}
+
+.ma-give small {
+  display: block;
+  font-size: 12px;
+  opacity: .9
+}
+
+.ma-give b {
+  display: block;
+  font-size: 26px;
+  margin-top: 2px
+}
+
+.ma-row {
+  border: 1px solid #e6e6e6;
+  border-radius: 14px;
+  padding: 11px 13px;
+  margin-top: 9px
+}
+
+.ma-row small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 3px
+}
+
+.ma-row span {
+  font-size: 14px;
+  font-weight: 600
+}
+
+@media (max-width:860px) {
+  .ma-wrap {
+    padding: 64px 20px
+  }
+
+  .ma-in {
+    grid-template-columns: 1fr;
+    gap: 44px
+  }
+
+  .ma-phone {
+    transform: none;
+    width: 250px
+  }
+
+  .ma-store {
+    flex: 1 1 100%
+  }
+}
+
+@media (max-width:420px) {
+  .ma-frow {
+    flex-direction: column
+  }
+
+  .ma-btn {
+    padding: 14px
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .ma-store {
+    transition: none
+  }
+}
